@@ -1,6 +1,6 @@
 # EMF Query Engine
 
-An academic project in the area of database management systems, exploring **Extended Multi-Feature (EMF) queries** — a query model that lets a single result row report several independently-grouped/filtered aggregates, including aggregates that depend on *each other*.
+An academic project in the area of database management systems, exploring **Extended Multi-Feature (EMF) queries** : a query model that lets a single result row report several independently-grouped/filtered aggregates, including aggregates that depend on *each other*.
 
 The project implements a small engine that takes an EMF query specification (a handful of Python-literal lists/dicts: `S`, `P`, `V`, `F`, `n`, `H`), generates a runnable Python script that executes the equivalent logic against a PostgreSQL `sales` table, and prints/saves the result as a table.
 
